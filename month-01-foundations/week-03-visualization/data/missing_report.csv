@@ -1,0 +1,13 @@
+,Column_Name,Missing_Count
+0,PassengerId,0
+1,Survived,0
+2,Pclass,0
+3,Name,0
+4,Sex,0
+5,Age,177
+6,SibSp,0
+7,Parch,0
+8,Ticket,0
+9,Fare,0
+10,Cabin,687
+11,Embarked,2
